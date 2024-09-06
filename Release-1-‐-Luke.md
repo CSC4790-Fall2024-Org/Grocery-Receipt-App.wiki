@@ -1,3 +1,12 @@
 ## 2. Documentation on Scope
 * The main concern that we have with scope currently is the implementation of a payment service. We aren't sure yet if it is within our scope to include connection to Venmo or Zelle to make the payment process easier. Our plan to address this is to gauge our possibilities as we develop our project and decide whether or not we will attempt the payment service connection later into our project. We believe that this is a good approach because we see this feature as additional, as our shallow trench stories don't require us to include this since we think that our app is still a complete product. 
 * We hope to make the scope big enough to where this app works for all receipts from retail stores. We are approaching the app in a universal mindset hoping to create algorithms with Amazon Texttract where we can make our app functional for different formats of receipts, rather than just a few stores that have straight forward, easy to decipher receipts.
+
+## 3. Modelstorming First Draft
+![image](https://github.com/user-attachments/assets/92c37627-a19a-426a-ab69-017492513177)
+
+## 4. Competing Products
+* "Tab - the Simple bill splitter" On Apple App Store: This app has similar functionalities where it reads a receipt automatically, bill is split, and venmo is used to pay. One difference is that Tab makes others join the same bill from their own phones, where our app would have it all done on one phone. Also, it is mainly used for restaurant bills where ours is for groceries.
+* "Splid" On App store: This, along with multiple other bill splitters, use credit card connection rather than receipt reading. 
+* "Splyt" on App store: This app is the most similar to our idea. The only difference again is that they have the functionality to invite friends to join and choose themselves, whereas ours is all by one user. It is also mainly used for restaurants.
+* Overall, there are apps that have similar ideas/functionalities as ours, but are advertised for different uses. Many of these apps are advertised to restaurant bill splitting, whereas ours is going to be advertised towards grocery receipts. Also, we are not connected to credit cards like some, rather we are reliant on receipts. 
