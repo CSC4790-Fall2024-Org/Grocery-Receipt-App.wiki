@@ -4,3 +4,4 @@
 * Every user should have equal rights to select who paid for what or choose if an item is shareable.
 * Every user should have the capability to modify the item name or item price in the situation the algorithm incorrectly calculates the price. 
 * Stakeholders should be able to see # of receipts processed, total amount of money processed through the API, and current/new users accessing the app. 
+
