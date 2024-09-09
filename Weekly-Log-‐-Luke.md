@@ -7,3 +7,9 @@ Week 1:
 | 8/28/24  | Thought of the idea and articulated it into a possible project  | IC  | 50  |
 | 8/30/24 | Researched different options for OCR to read receipts  | IC | 50  |
 | 9/3/24  | Continued research on tech stack/paths to take to start project  | OC  | 60 |
+| 9/4/24  | Decided who would be responsible for what in release 1  | IC  | 50 |
+| 9/6/24  | Researched competitors to our app  | IC  | 20 |
+| 9/6/24  | Modelstormed and created a very basic layout of our app  | IC  | 10 |
+| 9/6/24  | Looked into the scope of our project and set boundaries as to what we can and can't do given our time frame | IC  | 30 |
+
+
