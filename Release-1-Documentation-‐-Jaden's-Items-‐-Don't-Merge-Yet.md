@@ -3,7 +3,9 @@
 * Every user should have the capability to upload a receipt, add an unlimited number of users to split the receipt items across, and if possible connect their Venmo account to facilitate the process of sending the money that you owe. 
 * Every user should have equal rights to select who paid for what or choose if an item is shareable.
 * Every user should have the capability to modify the item name or item price in the situation the algorithm incorrectly calculates the price. 
-* Stakeholders should be able to see # of receipts processed, total amount of money processed through the API, and current/new users accessing the app. If enough time, potentially a feature where users can report bugs or make suggestions in the app.
+* In the testing phase, Developers should be able to see all user information, instances users they have scanned a receipt (if the scan was successful/with the receipt), the users they added to split the receipt with, and the final lists/price breakdown after the item delegation. So for each use of the app, developers can see the results of each component. 
+* Closer to the final version of the app, Developers should have limited access to user information, see if a receipt was correctly scanned, and then some form of user feedback feature at the end of the process so developers can see if the app did what it was supposed to/failed to do so.
+* Stakeholders should be able to see # of receipts processed, total amount of money processed through the API, and current/new users accessing the app (on monthly basis. If enough time, potentially a feature where users can report bugs or make suggestions in the app.
 
 ## 2. Risk identification and mitigation plans
 * The main components of the app are the upload feature, the Amazon Textract API reading the receipt, the designation feature/splitting feature, and then if possible the Venmo connection.
