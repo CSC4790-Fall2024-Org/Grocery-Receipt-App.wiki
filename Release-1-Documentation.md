@@ -36,3 +36,13 @@ The baseline resources needed for this app already exist, the challenge is combi
 The uploaded photo and produced data will all be temporarily stored, so now database or authentication will be needed.
 
 There is a potential for sending messages to the people you are sharing the receipt with, however that is a feature we will only add if we have time. That will use sms libraries already implemented in React Native.
+
+
+## 7. Interview with Stakeholder
+What are you initial thoughts on an application like this?
+* Intrigued by the concept and sees the usage. First things that stand out are data collection and what the end production is.
+Data will not be saved in the app and sign-in will not be necessary. No personal data will be required on the user side in the initial release goals.
+* What is the expected output of the app? Is it just a breakdown table, or a sharable breakdown, or a Venmo connection, or an alternate result?
+In out initial release goals, the plan is for there to be a breakdown of how much each person owes and the associated items that will be shown within the app. If timing allows, the sharing aspect will be added into the app. How that will manifest is still in discussion. The most viable option that we see so far is a connection to sms and messages that can be sent to the people the receipt is being split with.
+* Integration with a sharing feature would make this app more useful for me. In a dream scenario some sort of payment integration as well, however that is much less important to me than just being able to share the price split and the items.
+
