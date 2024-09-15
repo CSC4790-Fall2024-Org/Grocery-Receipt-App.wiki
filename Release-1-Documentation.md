@@ -30,9 +30,9 @@
 * Overall, there are apps that have similar ideas/functionalities as ours, but are advertised for different uses. Many of these apps are advertised to restaurant bill splitting, whereas ours is going to be advertised towards grocery receipts. Also, we are not connected to credit cards like some, rather we are reliant on receipts. 
 
 
-## 6. Feasibility:
-The baseline resources needed for this app already exist, the challenge is combining them into a streamlined app. The OCR we are planning to use for text reading is Amazon Extract (https://aws.amazon.com/textract/). It is free for 100 pages per month, so beyond our testing phase we will need to either switch accounts to one of the other group members or consider paying for the API. For under a million pages in a month, it would be $65 which is not cost effective for our purposes, so avoiding this situation is for the best.
+## 6. Feasibility
+The baseline resources needed for this app already exist, the challenge is combining them into a streamlined app. The OCR we are planning to use for text reading is Amazon Textract (https://aws.amazon.com/textract/). It is free for 100 pages per month, so beyond our testing phase we will need to either switch accounts to one of the other group members or consider paying for the API. For under a million pages in a month, it would be $65 which is not cost effective for our purposes, so avoiding this situation is for the best.
 
 The uploaded photo and produced data will all be temporarily stored, so now database or authentication will be needed.
 
-There is a potential for sending messages to the people you are sharing the receipt with, however that is a feature we will only add if we have time. That will use sms libraries already implemented in ReactNative.
+There is a potential for sending messages to the people you are sharing the receipt with, however that is a feature we will only add if we have time. That will use sms libraries already implemented in React Native.
