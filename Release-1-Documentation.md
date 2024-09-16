@@ -39,6 +39,8 @@ There is a potential for sending messages to the people you are sharing the rece
 
 
 ## 7. Interview with Stakeholder
+I interviewed Senior Economics and Communications double-major Carter Smith for his thoughts on design, feasibility, scope, and general thoughts and pitfalls of the application. The conversation was paraphrased with his answers/questions under the bullet points below.
+
 What are you initial thoughts on an application like this?
 * Intrigued by the concept and sees the usage. First things that stand out are data collection and what the end production is.
 
