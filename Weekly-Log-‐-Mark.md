@@ -12,4 +12,6 @@ Mark Faverzani's Weekly Logs:
 | 2 | 9/6/24  | More research into Textract pricing and ReactNative sms library  | OC  | 30 |
 | 3 | 9/9/24  | Updated sprint goals and setup npm,node  | IC  | 50 |
 | 3 | 9/10/24  | Interviewed stakeholders  | OC  | 50 |
-| 3 | 9/11/24  |   | IC  | 50 |
+| 3 | 9/11/24  |  Began coding | IC  | 50 |
+| 3 | 9/13/24  |  Met with project team to design release 1 demo | OC  | 50 |
+| 3 | 9/15/24  |  Finished my part of the release 1 documentation and report/demo | OC  | 120 |
