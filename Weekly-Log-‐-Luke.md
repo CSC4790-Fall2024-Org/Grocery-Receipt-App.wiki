@@ -11,5 +11,8 @@ Week 1:
 | 9/6/24  | Researched competitors to our app  | IC  | 20 |
 | 9/6/24  | Modelstormed and created a very basic layout of our app  | IC  | 10 |
 | 9/6/24  | Looked into the scope of our project and set boundaries as to what we can and can't do given our time frame | IC  | 30 |
+| 9/10/24  | Worked on connecting Textract to our Amazon AWS account, created lambda function | OC  | 120 |
+| 9/12/24  | Added required permissions and policies to use textract  | OC  | 60 |
+| 9/20/24  | Integrated our lambda function and S3 bucket to our application, can now upload photos to bucket and get output in tabular format  | OC  | 180 |
 
 
