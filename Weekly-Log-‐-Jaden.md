@@ -6,8 +6,11 @@
 |2| 9/2/24 | Researching/Testing Multiple OCRs to find one Applicable for our Project (Found Amazon Textract) | OC  | 60 |
 |2| 9/4/24 | Helped Create Items in To Do Column and Assigned Tasks to Team Members | IC  | 50  |
 |2| 9/6/24 | Finished Description for 2/3 of my Designated To Do Tasks (Identify 360 Perspectives/Risk Identification) | IC  | 50 |
-|3| 9/9/24 | x  | OC  | 60 |
-|3| 9/11/24 | y | IC  | 50  |
-|3| 9/13/24 | z | IC  | 50 |
+|3| 9/9/24 | Worked on setting up AWS account to work with Textract  | OC  | 60 |
+|3| 9/11/24 | Continued working on setting up the Textract API | IC  | 50  |
+|3| 9/13/24 | Tried Testing out the Textract API on AWS | IC  | 50 |
+|4| 9/16/24 | Successfully got Textract to work with Manually imported image in S3 Bucket  | OC  | 60 |
+|4| 9/18/24 | Added correct permissions to get Textract to work outside of AWS | IC  | 50  |
+|4| 9/20/24 | Integrated Lambda Function and S3 Bucket into Mobile App and can now upload photos to bucket to get a raw text output from Textract | IC  | 50 |
 
 
