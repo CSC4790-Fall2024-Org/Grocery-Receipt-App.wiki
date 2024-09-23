@@ -15,3 +15,7 @@ Mark Faverzani's Weekly Logs:
 | 3 | 9/11/24  |  Began coding | IC  | 50 |
 | 3 | 9/13/24  |  Met with project team to design release 1 demo | OC  | 50 |
 | 3 | 9/15/24  |  Finished my part of the release 1 documentation and report/demo | OC  | 120 |
+| 4 | 9/16/24  |  Release 1 Demo | IC  | 50 |
+| 4 | 9/18/24  |  Out of class with illness | OC  | 0 |
+| 4 | 9/20/24  |  Researched python table splitting for once data returned by Textract | OC  | 120 |
+| 5 | 9/23/24  |  Buddy team work, Textract pricing research | IC  | 50 |
