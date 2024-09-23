@@ -17,5 +17,5 @@ Mark Faverzani's Weekly Logs:
 | 3 | 9/15/24  |  Finished my part of the release 1 documentation and report/demo | OC  | 120 |
 | 4 | 9/16/24  |  Release 1 Demo | IC  | 50 |
 | 4 | 9/18/24  |  Out of class with illness | OC  | 0 |
-| 4 | 9/20/24  |  Integrated our lambda function and S3 bucket to our application, can now upload photos to bucket and get output in tabular format | OC  | 120 |
+| 4 | 9/20/24  |  Integrated our lambda function and S3 bucket to our application, can now upload photos to bucket and get output in tabular format | OC  | 50 |
 | 5 | 9/23/24  |  Buddy team work, Textract pricing research | IC  | 50 |
