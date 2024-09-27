@@ -14,5 +14,9 @@ Week 1:
 | 9/10/24  | Worked on connecting Textract to our Amazon AWS account, created lambda function | OC  | 120 |
 | 9/12/24  | Added required permissions and policies to use textract  | OC  | 60 |
 | 9/20/24  | Integrated our lambda function and S3 bucket to our application, can now upload photos to bucket and get output in tabular format  | OC  | 180 |
+| 9/25/24  | Worked on attempting to integrate ChatGPT and looked at different options for AI  | IC  | 60 |
+| 9/26/24  | Found out that we cannot use OpenAI, certain limits are too low for our requirements | OC  | 90 |
+
+
 
 
