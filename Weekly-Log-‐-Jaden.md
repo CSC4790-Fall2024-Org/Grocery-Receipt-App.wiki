@@ -12,5 +12,8 @@
 |4| 9/16/24 | Successfully got Textract to work with Manually imported image in S3 Bucket  | OC  | 60 |
 |4| 9/18/24 | Added correct permissions to get Textract to work outside of AWS | IC  | 50  |
 |4| 9/20/24 | Integrated Lambda Function and S3 Bucket into Mobile App and can now upload photos to bucket to get a raw text output from Textract | IC  | 50 |
-
+|5| 9/23/24 | Connected the DynamoDB to Amazon Textract and showed output to teammates/worked on solution for parsing raw text  | IC  | 50 |
+|4| 9/25/24 | Tried using Heuristics to parse receipt, tried using chatGPT to parse receipt, and began implementing Gemini to parse receipt | OC  | 50  |
+|4| 9/27/24 | Successfully connected Gemini to parse Receipt Data | OC | 50
+  
 
