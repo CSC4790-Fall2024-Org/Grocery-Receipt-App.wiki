@@ -16,6 +16,8 @@ Week 1:
 | 9/20/24  | Integrated our lambda function and S3 bucket to our application, can now upload photos to bucket and get output in tabular format  | OC  | 180 |
 | 9/25/24  | Worked on attempting to integrate ChatGPT and looked at different options for AI  | IC  | 60 |
 | 9/26/24  | Found out that we cannot use OpenAI, certain limits are too low for our requirements | OC  | 90 |
+| 9/27/24  | Worked with Gemini to output formatted list of items and prices | IC  | 60 |
+| 9/27/24  | Created a base UI for the home page, and passed the gemini output to the second page to show all items and prices | OC  | 90 |
 
 
 
