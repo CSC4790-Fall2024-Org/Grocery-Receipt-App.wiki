@@ -19,3 +19,6 @@ Mark Faverzani's Weekly Logs:
 | 4 | 9/18/24  |  Out of class with illness | OC  | 0 |
 | 4 | 9/20/24  |  Integrated our lambda function and S3 bucket to our application, can now upload photos to bucket and get output in tabular format | OC  | 50 |
 | 5 | 9/23/24  |  Buddy team work, Textract pricing research | IC  | 50 |
+| 5 | 9/25/24  |  Work with AI integration, prompting | IC  | 50 |
+| 5 | 9/27/24  |  UI design and app structure layout | IC  | 50 |
+| 6 | 9/30/24  |  Upload button/Home Screen design, AI prompting testing | IC  | 50 |
