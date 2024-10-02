@@ -1,1 +1,5 @@
-STart
+## 1. Velocity
+* 
+
+## 2. AI Usage
+* 
