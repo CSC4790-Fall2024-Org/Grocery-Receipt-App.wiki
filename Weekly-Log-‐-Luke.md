@@ -18,6 +18,8 @@ Week 1:
 | 9/26/24  | Found out that we cannot use OpenAI, certain limits are too low for our requirements | OC  | 90 |
 | 9/27/24  | Worked with Gemini to output formatted list of items and prices | IC  | 60 |
 | 9/27/24  | Created a base UI for the home page, and passed the gemini output to the second page to show all items and prices | OC  | 90 |
+| 9/30/24  | Created a secondary page that displays all of the items as separate clickable rows | IC  | 60 |
+| 10/2/24  | Added functionality of splitting items, there is now a running total for each contributor at the bottom of page 2 | OC  | 120 |
 
 
 
