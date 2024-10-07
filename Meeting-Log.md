@@ -1,5 +1,5 @@
 |Week| Meeting Topic | Follow up Actions | 
-|-| ------- | ------------- |---------------------------------------------------------- |
+|-| ------- |---------------------------------------------------------- |
 |1| Brainstormed Potential Ideas to Pursue | Individually Research various ideas, look into Tech Stack, OCRs, & Paths to build an app either on web or mobile | 
 |2| Find OCRs for our app, finish Github Repo Setup | Test OCRS online, Buildout Repo, Work on Wiki |  
 |3| Setup AWS Backend | Research how to setup an AWS account, connecting an API to React Native |  
