@@ -7,4 +7,4 @@
 * The other challenge we are working through is that sometimes the app glitches and when it advances to the page where the results should be shown it is blank. We then click back to the home page and press "analyze" again, and the second time the results will appear. We are still workshopping how too fix this issue, but it is not a major priority because the app still runs how we want it to most of the time.
 
 ## 3. Updated Model
-![](https://mail.google.com/mail/u/3?ui=2&ik=4c65b46eac&attid=0.1&permmsgid=msg-a:r-3186423148052406975&th=192679a037bb8a7c&view=fimg&fur=ip&sz=s0-l75-ft&attbid=ANGjdJ9quQUEBZe7QcRHnBf6plKdhLsm0gnBn8zBO76-f72lK-X2359l4X_YUt83iPkfZ_A5q1UMbC95tBKlVXAdGcAQaBT-7bzui4qZKay40b04qotqLH5-S1PJyaQ&disp=emb&realattid=50AD1CAC-07D2-4786-AF90-9616D0AE6683)
+![Link to Image (Cannot directly insert)](https://villanova-my.sharepoint.com/:i:/r/personal/jbresci1_villanova_edu/Documents/IMG_7691.jpg?csf=1&web=1&e=llabba)
