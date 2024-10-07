@@ -1,0 +1,3 @@
+1. Any major changes to previously existing code this includes initial structure changes (1-X lines), or re-working considerably older code (+1 week old) needs to be talked about first either in person or over text with all team members on board with whatever change is being made.
+2. For Communication, if any questions are sent in the group chat asking another member why they coded a component of the project in a certain way try to answer them in under 24 hrs. 
+3. No negative criticism on another team member's code, or coding style only offer positive, constructive feedback.
