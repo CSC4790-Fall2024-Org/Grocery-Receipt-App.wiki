@@ -15,5 +15,8 @@
 |5| 9/23/24 | Connected the DynamoDB to Amazon Textract and showed output to teammates/worked on solution for parsing raw text  | IC  | 50 |
 |5| 9/25/24 | Tried using Heuristics to parse receipt, tried using chatGPT to parse receipt, and began implementing Gemini to parse receipt | OC  | 50  |
 |5| 9/27/24 | Successfully connected Gemini to parse Receipt Data | OC | 50
+|6| 9/30/24 | Started work on a breakdown page to highlight the separate items each user had designated they would pay for/split  | IC  | 50 |
+|6| 10/2/24 | Created version 1 of breakdown page, including separate containers for individual user's items and those items' corresponding store price and discount amount. Also featured a expand effect for each container and a light/dark mode. | OC  | 100  |
+|6| 10/4/24 | Created version 2 of breakdown page, focusing on improving container functionality and how data was displayed. This includes, a new split column, a numeric split calculation col (store price/x people splitting item), a totals row, and horizontal container functionality. This required an entire restart and re-work of the structure for the containers.  | OC | 100
   
 
