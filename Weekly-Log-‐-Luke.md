@@ -21,7 +21,8 @@ Week 1:
 | 9/30/24  | Created a secondary page that displays all of the items as separate clickable rows | IC  | 60 |
 | 10/2/24  | Added functionality of splitting items, there is now a running total for each contributor at the bottom of page 2 | OC  | 120 |
 | 10/4/24  | Recorded demo of fully functioning app | IC | 20 |
-
+| 10/6/24  | Worked on design for item splitting page | OC  | 60 |
+| 10/8/24  | Brainstormed/explored different ways we could take the design for the app | OC  | 90 |
 
 
 
