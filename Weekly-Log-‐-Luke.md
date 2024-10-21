@@ -23,6 +23,9 @@ Week 1:
 | 10/4/24  | Recorded demo of fully functioning app | IC | 20 |
 | 10/6/24  | Worked on design for item splitting page | OC  | 60 |
 | 10/8/24  | Brainstormed/explored different ways we could take the design for the app | OC  | 90 |
+| 10/18/24  | Revamped list page to fit our theme better | OC  | 120 |
+| 10/20/24  | Thought of additions to list page and how to integrate, such as editing items. Also tested some edge cases with contributors and receipts. | OC  | 120 |
+
 
 
 
