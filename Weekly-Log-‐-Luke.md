@@ -25,6 +25,8 @@ Week 1:
 | 10/8/24  | Brainstormed/explored different ways we could take the design for the app | OC  | 90 |
 | 10/18/24  | Revamped list page to fit our theme better | OC  | 120 |
 | 10/20/24  | Thought of additions to list page and how to integrate, such as editing items. Also tested some edge cases with contributors and receipts. | OC  | 120 |
+| 10/16-18/24  | Went through 5+ iterations of our lists page to see what style our group and others outside of our group thought was best | IC  | 120 |
+| 10/25/24  | Helped integrate the summary page into our application as a third screen | IC  | 60 |
 
 
 
