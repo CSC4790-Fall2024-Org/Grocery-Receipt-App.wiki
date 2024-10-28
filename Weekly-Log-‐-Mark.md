@@ -24,6 +24,7 @@ Mark Faverzani's Weekly Logs:
 | 6 | 9/30/24  |  Upload button/Home Screen design, AI prompting testing | IC  | 50 |
 | 6 | 10/2/24  | Added home page functionality | IC  | 50 |
 | 6 | 10/4/24  | Recorded demo of fully functioning app | IC | 20 |
+| 7 | 10/7/24  | Agreed on final design and style choices | IC | 50 |
 | 8 | 10/21/24  | Style work | IC  | 50 |
 | 8 | 10/23  | Full redesign of home page, integration with rest of app | OC  | 180 |
 | 8 | 10/23-25/24  | Out of class (sick, personal reason) | IC  | 0 |
