@@ -27,6 +27,8 @@ Week 1:
 | 10/20/24  | Thought of additions to list page and how to integrate, such as editing items. Also tested some edge cases with contributors and receipts. | OC  | 120 |
 | 10/16-18/24  | Went through 5+ iterations of our lists page to see what style our group and others outside of our group thought was best | IC  | 120 |
 | 10/25/24  | Helped integrate the summary page into our application as a third screen | IC  | 60 |
+| 10/28/24  | Added contact autofill in the add contributor box | IC/OC | 120 |
+| 10/30/24  | Passed numbers of contributors from lists.js to breakdown.js to setup venmo integration from breakdown.js | IC  | 60 |
 
 
 
