@@ -26,5 +26,9 @@ Mark Faverzani's Weekly Logs:
 | 6 | 10/4/24  | Recorded demo of fully functioning app | IC | 20 |
 | 7 | 10/7/24  | Agreed on final design and style choices | IC | 50 |
 | 8 | 10/21/24  | Style work | IC  | 50 |
-| 8 | 10/23  | Full redesign of home page, integration with rest of app | OC  | 180 |
+| 8 | 10/23/24  | Full redesign of home page, integration with rest of app | OC  | 180 |
 | 8 | 10/23-25/24  | Out of class (sick, personal reason) | IC  | 0 |
+| 9 | 10/28/24  | Finalized homepage style | IC | 50 |
+| 9 | 10/30/24  | Integrated camera functionality | IC  | 50 |
+| 9 | 10/30/24  | Finished integrating camera functionality | OC  | 30 |
+| 9 | 11/1/24  | Design of Venmo page, brainstormed other potential features | IC  | 50 |
