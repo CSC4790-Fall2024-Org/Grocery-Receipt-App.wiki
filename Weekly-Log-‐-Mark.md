@@ -32,3 +32,5 @@ Mark Faverzani's Weekly Logs:
 | 9 | 10/30/24  | Integrated camera functionality | IC  | 50 |
 | 9 | 10/30/24  | Finished integrating camera functionality | OC  | 30 |
 | 9 | 11/1/24  | Design of Venmo page, brainstormed other potential features | IC  | 50 |
+| 9 | 11/4/24  | Remolded Venmo feature, started Venmo connection | IC  | 50 |
+| 9 | 11/8/24  | Design of Venmo page, brainstormed other potential features | IC  | 50 |
