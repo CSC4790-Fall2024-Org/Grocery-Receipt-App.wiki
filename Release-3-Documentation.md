@@ -18,3 +18,8 @@
 ### Notes
 * make the view summary a more obvious button, easier linear direction through the app.
 * Make all buttons across the app more obvious, address this by having a similar format for all buttons on the app.
+
+
+# How will we address these critiques?
+* Change the  "View Summary" buttons and the Venmo button so that they stand out more as buttons and the path through the app is much more obvious.
+* Add a warning to lists.js so that if users missed an item that has no contributors on it, it warns them that they missed one, but does not stop them from moving to the next page.
