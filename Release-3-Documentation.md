@@ -6,3 +6,15 @@
 
 ## 3. Alpha Testers
 * Insert info for each alpha tester here, broken up by tester
+
+* Alpha Tester 1: Joey Lamanna, senior CS major living in a room of 4 students
+###Notes
+* wondering if its going to work from certain distances
+* takes a long time to load for the upload and analyze button
+* might not notice venmo icon/understand that it is used to request payments
+* Maybe require that all items are selected on the list
+
+* Alpha Tester 2: Will Carnicelli, senior accounting major living in room of 4 students
+###Notes
+* make the view summary a more obvious button, easier linear direction through the app.
+* Make all buttons across the app more obvious, address this by having a similar format for all buttons on the app.
