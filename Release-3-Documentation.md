@@ -2,7 +2,11 @@
 * Our shallow trench is fully complete as of Release 3. Our shallow trench was described as "As a person living with roommates, I want to be able to upload a photo of my receipt, select items by roommate, and accurately split the bill between everyone, including tax." This is now fully possible in our application. The user can also send texts to roommates/contributors to the bill to request payments as well. This was one of our requirements that we wanted to finish if we had time, and we did. 
 
 ## 2. Test Cases
-* Insert table from excel sheet when completed
+| Date | Take picture of not text (no result) | Take picture of text (no result) | 1 item | 1-20 items | 20+ items | Photo 1'' away | 2'' away | 3+'' away | Dimly lit room | Super bright room | Receipt sideways | Receipt upsidedown | Leave out items | Leave out total/tax |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 13-Nov | Fail | Pass | Pass | Pass | Pass | Pass | Pass | Pass | n/a | n/a | Pass | Pass | n/a | n/a |
+| 15-Nov | Fail | Pass | Pass | Pass | Pass | Pass | Pass | Fail | n/a | n/a | Pass | Pass | Fail | Fail |
+
 
 ## 3. Alpha Testers
 * Insert info for each alpha tester here, broken up by tester
