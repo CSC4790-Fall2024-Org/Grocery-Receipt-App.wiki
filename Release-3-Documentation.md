@@ -24,7 +24,7 @@
 * Make all buttons across the app more obvious, address this by having a similar format for all buttons on the app.
 
 
-### Alpha Tester 3: Patrick McNulty, senior history major living in an apartment of 5. students
+### Alpha Tester 3: Patrick McNulty, senior history major living in an apartment of 5 students
 * View summary could be clearer and a clickable option to advance
 * Payment summary info is not contained in the box on the screen
 * Breakdown modal could be slightly higher for an easier click
