@@ -13,17 +13,23 @@
 ## 3. Alpha Testers
 * Insert info for each alpha tester here, broken up by tester
 
-* Alpha Tester 1: Joey Lamanna, senior CS major living in a room of 4 students
-### Notes
+### Alpha Tester 1: Joey Lamanna, senior CS major living in a room of 4 students
 * wondering if its going to work from certain distances
 * takes a long time to load for the upload and analyze button
 * might not notice venmo icon/understand that it is used to request payments
 * Maybe require that all items are selected on the list
 
-* Alpha Tester 2: Will Carnicelli, senior accounting major living in room of 4 students
-### Notes
+### Alpha Tester 2: Will Carnicelli, senior accounting major living in room of 4 students
 * make the view summary a more obvious button, easier linear direction through the app.
 * Make all buttons across the app more obvious, address this by having a similar format for all buttons on the app.
+
+
+### Alpha Tester 3: Patrick McNulty, senior history major living in an apartment of 5. students
+* View summary could be clearer and a clickable option to advance
+* Payment summary info is not contained in the box on the screen
+* Breakdown modal could be slightly higher for an easier click
+* Select who paid seems like a lot of info, should just be through numbers since its already there
+* First thought with Venmo icon was "cool Venmo included" not to click on it to advance
 
 
 # How will we address these critiques?
