@@ -32,5 +32,10 @@ Mark Faverzani's Weekly Logs:
 | 9 | 10/30/24  | Integrated camera functionality | IC  | 50 |
 | 9 | 10/30/24  | Finished integrating camera functionality | OC  | 30 |
 | 9 | 11/1/24  | Design of Venmo page, brainstormed other potential features | IC  | 50 |
-| 9 | 11/4/24  | Remolded Venmo feature, started Venmo connection | IC  | 50 |
-| 9 | 11/8/24  | Design of Venmo page, brainstormed other potential features | IC  | 50 |
+| 10 | 11/4/24  | Remolded Venmo feature, started Venmo connection | IC  | 50 |
+| 10 | 11/8/24  | Home Screen redesign | IC  | 50 |
+| 11 | 11/11/24  | Added force prompt to include phone number | IC  | 50 |
+| 11 | 11/13/24  | Created test cases and started testing | IC  | 50 |
+| 11 | 11/15/24  | Cleaned up final page design, began presentation | IC  | 50 |
+| 11 | 11/17/24  | Alpha testing, presentation work, poster | OC  | 120 |
+| 12 | 11/18/24  | Presentation | IC  | 50 |
