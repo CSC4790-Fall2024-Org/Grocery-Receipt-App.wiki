@@ -7,6 +7,8 @@
 | 13-Nov | Fail | Pass | Pass | Pass | Pass | Pass | Pass | Pass | n/a | n/a | Pass | Pass | n/a | n/a |
 | 15-Nov | Fail | Pass | Pass | Pass | Pass | Pass | Pass | Fail | n/a | n/a | Pass | Pass | Fail | Fail |
 
+* Note: Test case #1 logged as bug, kept in the design as a funny joke feature
+
 
 ## 3. Alpha Testers
 * Insert info for each alpha tester here, broken up by tester
