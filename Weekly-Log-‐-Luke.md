@@ -32,6 +32,10 @@ Week 1:
 | 11/4/24  | Continued to edit the styles of lists.js, added an edit button for prices and discount | IC/OC | 120 |
 | 11/6-8/24  | Brainstormed ideas for integrating venmo/text messaging to our application | IC | 120 |
 | 11/8/24  | Changed the layout of lists.js. Removed the modal for selecting users, added buttons on the cards to reduce the overall time | OC | 120 |
+| 11/12/24  | Added functionality of removing users | IC/OC | 120 |
+| 11/14/24  | Added editing prices of items | OC | 120 |
+
+
 
 
 
