@@ -34,6 +34,9 @@ Week 1:
 | 11/8/24  | Changed the layout of lists.js. Removed the modal for selecting users, added buttons on the cards to reduce the overall time | OC | 120 |
 | 11/12/24  | Added functionality of removing users | IC/OC | 120 |
 | 11/14/24  | Added editing prices of items | OC | 120 |
+| 11/20/24  | Emphasized button on view summary, and added a select all option for each contributor at the bottom of the screen | OC | 180 |
+| 11/24/24  | Helped complete the formatting of the last page  | OC | 120 |
+
 
 
 
