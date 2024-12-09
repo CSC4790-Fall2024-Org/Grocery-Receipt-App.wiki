@@ -4,7 +4,7 @@
 ## 1.2. Final Poster
 [Poster](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/Divvy%20Poster.JPG)
 ## 1.3. Lightning Talk
-[Lightning Talk]()
+[Lightning Talk](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/Lightning%20Talk%20Slides%20-%20Grocery%20Receipt%20App%20-%20Jaden%2C%20Mark%2C%20Luke.pptx)
 ## 1.4. Project Management
 [Project Management]()
 ## 1.5. Final Demo Video
