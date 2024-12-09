@@ -1,8 +1,8 @@
 # 1. Final Artifacts
 ## 1.1. Final Abstract
-[Abstract]()
+[Abstract](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/abstract/Divvy%20Abstract.txt)
 ## 1.2. Final Poster
-[Poster]()
+[Poster](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/Divvy%20Poster.JPG)
 ## 1.3. Lightning Talk
 [Lightning Talk]()
 ## 1.4. Project Management
