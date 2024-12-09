@@ -16,17 +16,50 @@
 
 # 2. Requirements
 ## 2.1 Key User Stories
+Create table
 
 ## 2.2 Requirements Analysis Artifact
 [Interview with Stakeholder](https://github.com/CSC4790-Fall2024-Org/Grocery-Receipt-App/wiki/Release-1-Documentation#7-interview-with-stakeholder)
+
 # 3. Scope Adjustments
 New paragraph here about scope
+
 # 4. Risks
 [Risks](https://github.com/CSC4790-Fall2024-Org/Grocery-Receipt-App/wiki/Release-1-Documentation#2-risk-identification-and-mitigation-plans)
+
 # 5. Design
+## 5.1 Design Narrative
+New paragraph here
+
+## 5.2 Design Diagram
+Link to diagram, might need to upload somewhere in wiki
+
 # 6. Implementation
+## 6.1 Development Environment
+Link to tech stack wiki entry and development tools used
+
+## 6.2 Implementation Challenges
+New content – Briefly explain any obstacles you encountered during implementation and how you resolved them. Several teams already documented these to some degree; if so, link to the wiki entry or issue.
+
+## 6.3 Code Samples
+Link 2 or more key code sections using '''this style''', especially any that show solutions from 6.2
+
+## 6.4 User Interface
+Link or add photos of the app from the poster
+
 # 7. Testing
+## 7.1 Test Scenarios
+[Test Scenarios](https://github.com/CSC4790-Fall2024-Org/Grocery-Receipt-App/wiki/Release-3-Documentation#2-test-cases)
+
+## 7.2 Alpha Test Results
+[Alpha Tests](https://github.com/CSC4790-Fall2024-Org/Grocery-Receipt-App/wiki/Release-3-Documentation#3-alpha-testers)
+
+## 7.3 Known Issues
+Link any known bugs to their issue tags, I think we have 2? Need to find where to access them
+
 # 8. Future Plans
+New paragraph on future plans
+
 # 9. Project Retrospective
 ## 9.1 Reflection
 - What went well: Finished everything we included in our limited and ambitious scope. We made an end to end working mobile app.
