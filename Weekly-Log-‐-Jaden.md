@@ -28,5 +28,28 @@
 |9| 10/25/24 | Began drawing out the coding return statement for the Venmo Page  | IC  | 50 |
 |9| 10/27/24 | Found Billing Issue on AWS Services then switched from AnalyzeDocument to DetectDocumentText | OC  | 50  |
 |9| 10/29/24 | Brainstormed on Analytics Page + Further coded Venmo Page + Thought about Test Cases | OC | 50
+
+|10| 11/04/24 | Adjusted Styling of Breakdown Page and Venmo Page| IC  | 50 |
+|10| 11/06/24 | Adjusted Styling of Breakdown Page and Venmo Page | OC  | 50  |
+|10| 11/08/24 | Adjusted Styling of Breakdown Page and Venmo Page | OC | 50 |
+
+
+|11| 11/11/24 | Fixing Venmo Bugs  | IC  | 50 |
+|11| 11/13/24 | Fixing Venmo Bugs | OC  | 50  |
+|11| 11/15/24 | Fixing Venmo Bugs | OC | 50 |
+
+|12| 11/18/24 | Fixing Phone Sizing Issue on Breakdown Page | IC  | 50 |
+|12| 11/20/24 | Fixing Phone Sizing Issue on Breakdown Page| OC  | 50  |
+|12| 11/22/24 | Fixing Phone Sizing Issue on Breakdown Page | OC | 50 |
+
+|12| 11/25/24 | Combined All Pages and Worked on Fixing Bugs | IC  | 50 |
+|12| 11/27/24 | Combined All Pages and Worked on Fixing Bugs | OC  | 50  |
+|12| 11/29/24 | Combined All Pages and Worked on Fixing Bugs | OC | 50 |
+
+|13| 12/02/24 | Final Presentation Practice  | IC  | 50 |
+|13| 12/04/24 | Final Presentation Practice  | OC  | 50  |
+|13| 12/06/24 | Final Presentation Practice  | OC | 50 |
+
+
   
 
