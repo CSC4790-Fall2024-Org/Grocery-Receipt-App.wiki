@@ -51,7 +51,8 @@ Another problem that we ran into was integrating Amazon Textract. AWS was someth
 
 ## 6.3 Code Samples
 Prompt engineering was a very important part of our project. This is what we asked Google AI to do with the raw text from Textract:
-'''const prompt = `"extractedText":"${extractedText}"
+
+const prompt = `"extractedText":"${extractedText}"
 
             Using extractedText, generate a JSON object with the following structure:
     
@@ -71,7 +72,7 @@ Prompt engineering was a very important part of our project. This is what we ask
             Use the provided \`extractedText\` to extract item details.  The \`itemname\` should be the product name. The \`pricename\` should be the item's original price. The \`discountamount\` should be the discount applied to that item (0 if no discount).  Accurately identify discounts, even if they are on a separate line like "2.90-". Associate discounts with the correct item based on their proximity in the text.  The \`subtotal\`, \`tax\`, and \`total\` should reflect the final calculated amounts from the receipt. There should only be ONE itemname, price, and discountamount per object.
     
             Do not include any explanatory text or code; only provide the JSON output.
-            `;'''
+            `;
 
 ## 6.4 User Interface
 Link or add photos of the app from the poster
