@@ -74,6 +74,31 @@ Prompt engineering was a very important part of our project. This is what we ask
             Do not include any explanatory text or code; only provide the JSON output.
             `;```
 
+Another code snippet that is important is the Venmo link generation:
+
+```const createVenmoLink = (amount, note, recipient) => {
+
+  let formattedUsername = recipient;
+  
+  // Check if it's a phone number (contains numbers)
+  if (/\d/.test(venmoUsername)) {
+      // Remove +1 prefix if it exists
+      formattedUsername = formattedUsername.replace(/^\+1-?/, '');
+      
+      // Remove leading 1 if it exists
+      formattedUsername = formattedUsername.replace(/^1-?/, '');
+      
+      // Get only the last 10 digits plus any dashes between them
+      const digits = formattedUsername.replace(/\D/g, '').slice(-10);
+      if (digits.length === 10) {
+          // Keep original dashes if they exist in the correct positions
+          formattedUsername = formattedUsername.slice(-12); // account for possible dashes
+      }
+  }
+  console.log(formattedUsername);
+  return `venmo://paycharge?txn=pay&recipients=${formattedUsername}&amount=${amount}&note=${encodeURIComponent(note)}`;
+};```
+
 ## 6.4 User Interface
 Link or add photos of the app from the poster
 
