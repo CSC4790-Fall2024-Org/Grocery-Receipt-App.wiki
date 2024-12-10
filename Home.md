@@ -113,10 +113,11 @@ Link or add photos of the app from the poster
 [Alpha Tests](https://github.com/CSC4790-Fall2024-Org/Grocery-Receipt-App/wiki/Release-3-Documentation#3-alpha-testers)
 
 ## 7.3 Known Issues
-Link any known bugs to their issue tags, I think we have 2? Need to find where to access them
+[Radio button bug](https://github.com/orgs/CSC4790-Fall2024-Org/projects/12/views/1?pane=issue&itemId=90460556&issue=CSC4790-Fall2024-Org%7CGrocery-Receipt-App%7C51)
+[Fake item generation bug](https://github.com/orgs/CSC4790-Fall2024-Org/projects/12/views/1?pane=issue&itemId=90460640&issue=CSC4790-Fall2024-Org%7CGrocery-Receipt-App%7C52)
 
 # 8. Future Plans
-New paragraph on future plans
+We hope to release this to the app store. Luke will spend extra time on this in the Spring and researching what we need to change in order to get it ready for the app store. Some of the things that we will look into changing is the way we use textract and Google AI. Both of these services become paid services once we reach a certain number of uses per minute or per month. One thing that we may look into is training our own model on the images that we have been testing on since they are all stored in our S3 bucket with the responses that Google AI is giving us so that in the future we do not need to rely on Google AI and pay for their services.
 
 # 9. Project Retrospective
 ## 9.1 Reflection
