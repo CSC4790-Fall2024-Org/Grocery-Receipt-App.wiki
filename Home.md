@@ -97,7 +97,9 @@ Another code snippet that is important is the Venmo link generation:
   }
   console.log(formattedUsername);
   return `venmo://paycharge?txn=pay&recipients=${formattedUsername}&amount=${amount}&note=${encodeURIComponent(note)}`;
-};```
+};
+```
+
 
 ## 6.4 User Interface
 Link or add photos of the app from the poster
