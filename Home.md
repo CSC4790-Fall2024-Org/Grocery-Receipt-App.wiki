@@ -43,10 +43,11 @@ Link to diagram, might need to upload somewhere in wiki
 
 # 6. Implementation
 ## 6.1 Development Environment
-Link to tech stack wiki entry and development tools used
+[Tech Stack](https://github.com/CSC4790-Fall2024-Org/Grocery-Receipt-App/wiki/Tech-Stack)
 
 ## 6.2 Implementation Challenges
-New content – Briefly explain any obstacles you encountered during implementation and how you resolved them. Several teams already documented these to some degree; if so, link to the wiki entry or issue.
+One of the biggest obstacles we ran into during implementation was getting some of the styling to work across all different devices. All 3 of our mobile devices have different widths, and the styling only worked as intended on some of the devices. We had to rewrite our styling and architecture for the summary page in order to account for this.
+Another problem that we ran into was integrating Amazon Textract. AWS was something that we had never worked with before, and using Lambda functions to integrate Textract was difficult. Tutorials helped us out a lot and it took a lot of time to learn the ins and outs of AWS.
 
 ## 6.3 Code Samples
 Link 2 or more key code sections using '''this style''', especially any that show solutions from 6.2
