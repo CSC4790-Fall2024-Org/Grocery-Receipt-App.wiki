@@ -50,7 +50,28 @@ One of the biggest obstacles we ran into during implementation was getting some 
 Another problem that we ran into was integrating Amazon Textract. AWS was something that we had never worked with before, and using Lambda functions to integrate Textract was difficult. Tutorials helped us out a lot and it took a lot of time to learn the ins and outs of AWS.
 
 ## 6.3 Code Samples
-Link 2 or more key code sections using '''this style''', especially any that show solutions from 6.2
+Prompt engineering was a very important part of our project. This is what we asked Google AI to do with the raw text from Textract:
+'''const prompt = `"extractedText":"${extractedText}"
+
+            Using extractedText, generate a JSON object with the following structure:
+    
+            \`\`\`json
+            {
+              "items": [
+                {"itemname": "string", "pricename": number, "discountamount": number},
+                {"itemname": "string", "pricename": number, "discountamount": number},
+                // ... more items
+              ],
+              "subtotal": number,
+              "tax": number,
+              "total": number
+            }
+            \`\`\`
+    
+            Use the provided \`extractedText\` to extract item details.  The \`itemname\` should be the product name. The \`pricename\` should be the item's original price. The \`discountamount\` should be the discount applied to that item (0 if no discount).  Accurately identify discounts, even if they are on a separate line like "2.90-". Associate discounts with the correct item based on their proximity in the text.  The \`subtotal\`, \`tax\`, and \`total\` should reflect the final calculated amounts from the receipt. There should only be ONE itemname, price, and discountamount per object.
+    
+            Do not include any explanatory text or code; only provide the JSON output.
+            `;'''
 
 ## 6.4 User Interface
 Link or add photos of the app from the poster
