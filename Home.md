@@ -16,7 +16,14 @@
 
 # 2. Requirements
 ## 2.1 Key User Stories
-Create table
+| User Story | Status |
+|------------------|------------------|
+| As a person living with roommates, I want to be able to upload a photo of my receipt, select items by roommate, and accurately split the bill between everyone, including tax. (Shallow trench)   | Met *Shallow Trench   |
+| As a user, I want to assign items to individuals and split items multiple ways   | Met   |
+| As a developer, I want the code to be well documented and maintainable so that I can update the code/find issues easily.  | Deferred, need to redocument code  |
+| As a user, I want the OCR to be able to read receipts of up to 100 items  | Met  |
+| As a college student, I want to be able to easily send my share of the bill via venmo or zelle to my roommates.  | Met, venmo integrated  |
+
 
 ## 2.2 Requirements Analysis Artifact
 [Interview with Stakeholder](https://github.com/CSC4790-Fall2024-Org/Grocery-Receipt-App/wiki/Release-1-Documentation#7-interview-with-stakeholder)
