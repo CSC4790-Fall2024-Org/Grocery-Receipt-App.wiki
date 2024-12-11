@@ -103,7 +103,7 @@ Another code snippet that is important is the Venmo link generation:
 
 
 ## 6.4 User Interface
-Link or add photos of the app from the poster
+[Photos of user interface](https://github.com/CSC4790-Fall2024-Org/Grocery-Receipt-App/wiki/User-interface-photos)
 
 # 7. Testing
 ## 7.1 Test Scenarios
